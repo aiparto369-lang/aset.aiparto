@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T13:50:37.397238+00:00",
+  "generated_at": "2026-11-29T21:28:59.378520+00:00",
   "engine_version": "2.1.0",
   "build_mode": "clean",
   "licence_class": "EXCHANGE_PUBLIC_API",
   "anchors": {
-    "xau_usd": 3653.6875,
+    "xau_usd": 3655.91,
     "xau_source": "multi-venue median",
     "xau_status": "CROSS_CHECKED",
-    "xau_divergence_pct": 0.0026632337474198965,
-    "usd_irr_crypto": 2997072.5,
+    "xau_divergence_pct": 0.002725735048325089,
+    "usd_irr_crypto": 2997047.5,
     "usd_irr_cash": null,
-    "usd_irr_used": 2997072.5,
+    "usd_irr_used": 2997047.5,
     "anchor_kind": "EXCHANGE_LIVE",
     "usdt_spread_bps": null,
     "tether_premium_pct": null,
     "same_instant_legs": true
   },
-  "reference_irr_per_gram": 352531265.0070643,
+  "reference_irr_per_gram": 352753772.46129924,
   "reference_status": "CROSS_CHECKED",
   "reference_routes": {
-    "a": 352062452.70444334,
-    "b": 353000077.30968523,
-    "gap_pct": 0.0026632337474198965
+    "a": 352273670.11667967,
+    "b": 353233874.8059188,
+    "gap_pct": 0.002725735048325089
   },
   "sources_used": [
     "routeA:bitpin",
@@ -35,7 +35,7 @@
   "arbitrage": {
     "rows": [],
     "faults": [],
-    "reference_pure_gram_irr": 352531265.0070643
+    "reference_pure_gram_irr": 352753772.46129924
   },
   "consistency": {
     "status": "NOT_APPLICABLE",
