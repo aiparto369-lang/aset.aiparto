@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T18:16:12.975681+00:00",
+  "generated_at": "2026-12-23T22:01:53.504528+00:00",
   "engine_version": "2.1.0",
   "build_mode": "clean",
   "licence_class": "EXCHANGE_PUBLIC_API",
   "anchors": {
-    "xau_usd": 3587.805,
+    "xau_usd": 3605.7125,
     "xau_source": "multi-venue median",
     "xau_status": "CROSS_CHECKED",
-    "xau_divergence_pct": -0.0004178161146272288,
-    "usd_irr_crypto": 2909687.5,
+    "xau_divergence_pct": 0.000981280303690459,
+    "usd_irr_crypto": 2909612.5,
     "usd_irr_cash": null,
-    "usd_irr_used": 2909687.5,
+    "usd_irr_used": 2909612.5,
     "anchor_kind": "EXCHANGE_LIVE",
     "usdt_spread_bps": null,
     "tether_premium_pct": null,
     "same_instant_legs": true
   },
-  "reference_irr_per_gram": 335564109.28210926,
+  "reference_irr_per_gram": 337466246.8024515,
   "reference_status": "CROSS_CHECKED",
   "reference_routes": {
-    "a": 335634225.9762259,
-    "b": 335493992.5879926,
-    "gap_pct": -0.0004178161146272288
+    "a": 337300753.5095321,
+    "b": 337631740.09537095,
+    "gap_pct": 0.000981280303690459
   },
   "sources_used": [
     "routeA:bitpin",
@@ -35,7 +35,7 @@
   "arbitrage": {
     "rows": [],
     "faults": [],
-    "reference_pure_gram_irr": 335564109.28210926
+    "reference_pure_gram_irr": 337466246.8024515
   },
   "consistency": {
     "status": "NOT_APPLICABLE",
@@ -45,7 +45,7 @@
   "breakeven_usd_irr_at_zero_bubble": {},
   "faults": [
     "_ramzinex_gold_irr_per_gram: HTTPError",
-    "دو مسیر مستقل با اختلاف -0.04٪ هم‌خوانی دارند."
+    "دو مسیر مستقل با اختلاف +0.10٪ هم‌خوانی دارند."
   ],
   "disclaimer": "این ابزار تحلیل ارزش نسبی بر پایه داده عمومی بازار است و توصیه سرمایه‌گذاری نیست."
 }
